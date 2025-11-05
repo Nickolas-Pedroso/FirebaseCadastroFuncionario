@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193162878118",
+    "project_id": "crudfirebase2-80c19",
+    "storage_bucket": "crudfirebase2-80c19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193162878118:android:63053e6f64ca0c75692867",
+        "android_client_info": {
+          "package_name": "com.example.crudfirebase2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDB1morhc4j0LV5G5TS7ycLq5rLRKl0KlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
